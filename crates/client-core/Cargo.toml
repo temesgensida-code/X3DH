@@ -1,0 +1,11 @@
+[package]
+name = "client-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+wire = { path = "../wire" }
+anyhow = { workspace = true }
+rand = { workspace = true }
+reqwest = { workspace = true }
+libsignal-protocol = { workspace = true }

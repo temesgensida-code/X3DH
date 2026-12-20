@@ -235,6 +235,8 @@ dependencies = [
  "libsignal-protocol",
  "rand",
  "reqwest",
+ "serde",
+ "serde_json",
  "wire",
 ]
 

@@ -8,4 +8,6 @@ wire = { path = "../wire" }
 anyhow = { workspace = true }
 rand = { workspace = true }
 reqwest = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
 libsignal-protocol = { workspace = true }
